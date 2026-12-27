@@ -2,6 +2,11 @@
 
 Handwritten notes, diagrams and an infinite canvas for [offidia](https://github.com/cr545l/offidia), the note app that lives in a single HTML file. Made for [offidia#42](https://github.com/cr545l/offidia/issues/42).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/canvas-dark.png">
+  <img src="docs/canvas-light.png" alt="A canvas page in offidia: a handwritten title with highlighter, a flowchart with attached arrows, and a sticky note">
+</picture>
+
 - **Canvas page**: a full page to write and draw on, from the sidebar's **+** menu.
 - **Drawing block**: a smaller canvas inside any page, with `/Drawing`. Drag its bottom edge to change the height.
 
