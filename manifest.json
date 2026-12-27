@@ -1,0 +1,17 @@
+{
+  "id": "canvas",
+  "name": "Canvas",
+  "version": "1.0.0",
+  "api": 1,
+  "author": "offidia",
+  "url": "https://github.com/cr545l/offidia-plugin-canvas",
+  "description": "Handwritten notes, diagrams and an infinite canvas. Pressure-sensitive pen, highlighter, shapes, arrows that stay attached, text and sticky notes. Make a canvas page from the sidebar's + menu, or put a drawing in any page with /Drawing. Everything is saved in the document. Needs no permissions.",
+  "locales": {
+    "ko": { "name": "캔버스", "description": "손글씨 노트, 다이어그램, 무한 캔버스입니다. 필압을 따르는 펜, 형광펜, 도형, 도형에 붙어 따라다니는 화살표, 텍스트, 스티커 메모가 있습니다. 사이드바의 + 메뉴에서 캔버스 페이지를 만들거나 /그림으로 아무 페이지에나 넣으세요. 모두 문서 안에 저장되고, 권한이 필요 없습니다." },
+    "ja": { "name": "キャンバス", "description": "手書きノート、図、無限キャンバスです。筆圧対応のペン、蛍光ペン、図形、図形についてくる矢印、テキスト、付箋があります。サイドバーの + メニューでキャンバスページを作るか、/図 でどのページにも挿入できます。すべて文書に保存され、権限は不要です。" },
+    "zh": { "name": "画布", "description": "手写笔记、图表和无限画布。支持压感的钢笔、荧光笔、形状、会跟随形状的箭头、文本和便签。从侧边栏的 + 菜单新建画布页面，或用 /绘图 插入任意页面。所有内容都保存在文档中，不需要任何权限。" },
+    "es": { "name": "Lienzo", "description": "Notas manuscritas, diagramas y un lienzo infinito. Bolígrafo sensible a la presión, marcador, formas, flechas que siguen a las formas, texto y notas adhesivas. Crea una página de lienzo desde el menú + de la barra lateral o inserta un dibujo en cualquier página con /Dibujo. Todo se guarda en el documento. No necesita permisos." },
+    "fr": { "name": "Canevas", "description": "Notes manuscrites, diagrammes et canevas infini. Stylo sensible à la pression, surligneur, formes, flèches qui restent attachées, texte et notes adhésives. Créez une page canevas depuis le menu + de la barre latérale ou insérez un dessin dans une page avec /Dessin. Tout est enregistré dans le document. Aucune autorisation nécessaire." }
+  },
+  "permissions": []
+}
